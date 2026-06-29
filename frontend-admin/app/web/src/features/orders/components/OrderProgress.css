@@ -1,0 +1,163 @@
+.order-progress-container {
+    width: 100%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    margin-bottom: 20px;
+}
+
+.progress-track {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 10px 0;
+}
+
+.progress-step {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.step-pointer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.step-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #e0e0e0;
+    transition: all 0.3s ease;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px #f0f2f5;
+    z-index: 2;
+}
+
+.step-line {
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background: #f0f2f5;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.line-fill {
+    width: 0;
+    height: 100%;
+    background: var(--admin-primary);
+}
+
+.step-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: #a0a0a0;
+    text-align: center;
+    line-height: 1.2;
+    margin-top: 4px;
+}
+
+.progress-step.active .step-dot {
+    background: var(--admin-primary);
+    transform: scale(1.3);
+    box-shadow: 0 0 0 3px rgba(var(--admin-primary-rgb, 79, 70, 229), 0.1);
+    animation: active-dot-pulse-admin 2s infinite;
+}
+
+@keyframes active-dot-pulse-admin {
+    0% { box-shadow: 0 0 0 0px rgba(79, 70, 229, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(79, 70, 229, 0); }
+    100% { box-shadow: 0 0 0 0px rgba(79, 70, 229, 0); }
+}
+
+.progress-step.active .step-label {
+    color: var(--admin-primary);
+    font-weight: 700;
+}
+
+.progress-step.completed .step-dot {
+    background: var(--admin-primary);
+}
+
+.progress-step.completed .line-fill {
+    width: 100%;
+}
+
+.progress-step.completed .step-label {
+    color: #434343;
+}
+
+.order-progress-container.is-cancelled {
+    background: rgba(255, 241, 240, 0.8);
+    border: 1px solid #ffa39e;
+    padding: 12px;
+}
+
+.cancelled-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #cf1322;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .order-progress-container {
+        padding: 10px 5px;
+    }
+    
+    .progress-track {
+        padding: 0;
+    }
+
+    .step-label {
+        font-size: 0.6rem;
+        word-break: break-word;
+        max-width: 60px;
+    }
+
+    .step-dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .step-pointer {
+        margin-bottom: 4px;
+    }
+}
+
+@media (max-width: 400px) {
+    .step-label {
+        font-size: 0.55rem;
+        max-width: 50px;
+    }
+}
+
+.step-date {
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 2px;
+    font-weight: 500;
+}
+
+.progress-step.completed .step-date, 
+.progress-step.active .step-date {
+    color: var(--admin-primary);
+}
+

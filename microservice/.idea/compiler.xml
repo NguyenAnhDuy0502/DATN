@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="discoveryserver" />
+        <module name="payment-service" />
+        <module name="gateway" />
+        <module name="shipping-service" />
+      </profile>
+      <profile name="Annotation profile for user-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/unknown/lombok-unknown.jar" />
+        </processorPath>
+        <module name="chatbot-service" />
+        <module name="product" />
+        <module name="auth-service" />
+        <module name="review-service" />
+        <module name="promotion-service" />
+        <module name="user-service" />
+        <module name="order" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="auth-service" options="-parameters" />
+      <module name="chatbot-service" options="-parameters" />
+      <module name="discoveryserver" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="order" options="-parameters" />
+      <module name="payment-service" options="-parameters" />
+      <module name="product" options="-parameters" />
+      <module name="promotion-service" options="-parameters" />
+      <module name="review-service" options="-parameters" />
+      <module name="shipping-service" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,123 @@
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import { useLanguage } from "@/store/LanguageContext";
+import { Layout, Row, Col, Typography, Input, Button, Checkbox, Space, FloatButton } from 'antd';
+import {
+  EnvironmentOutlined,
+  PhoneOutlined,
+  FacebookFilled,
+  InstagramFilled,
+  TwitterSquareFilled,
+  YoutubeFilled,
+  LinkedinFilled,
+  MessageOutlined
+} from '@ant-design/icons';
+import logo_image from "@/assets/images/logo.svg";
+import logoSaleNoti from "@/assets/images/logoSaleNoti.png";
+import "./Footer.css";
+
+const { Footer: AntFooter } = Layout;
+const { Title, Text, Paragraph } = Typography;
+
+export default function Footer() {
+  const { t } = useLanguage();
+
+  return (
+    <AntFooter className="app-footer">
+      <div className="footer-container">
+        <div className="footer-top-brand">
+          <div className="footer-logo-wrapper">
+            <img src={logo_image} alt="BKEUTY" className="footer-brand-logo" width="168" height="40" />
+          </div>
+          <div className="footer-certificates">
+            <a href="http://online.gov.vn/Home/WebDetails/113642" target="_blank" rel="noopener noreferrer">
+              <img
+                src={logoSaleNoti}
+                alt="Bộ Công Thương"
+                className="gov-cert-img"
+                width="145"
+                height="55"
+              />
+            </a>
+          </div>
+        </div>
+
+        <Row gutter={[48, 32]}>
+          <Col xs={24} sm={12} md={6}>
+            <Title level={4} className="footer-title">{t('support_team')}</Title>
+            <Space orientation="vertical" size="middle">
+              <Link to="/retail-system" className="footer-link">{t('retail_system')}</Link>
+              <Link to="/contact" className="footer-link">{t('contact')}</Link>
+              <Link to="/faq" className="footer-link">{t('faq')}</Link>
+              <Link to="/about-brand" className="footer-link">{t('about_brand')}</Link>
+            </Space>
+          </Col>
+
+          <Col xs={24} sm={12} md={6}>
+            <Title level={4} className="footer-title">{t('product_section')}</Title>
+            <Space orientation="vertical" size="middle">
+              <Link to="/product" className="footer-link">{t('makeup')}</Link>
+              <Link to="/product" className="footer-link">{t('skincare')}</Link>
+              <Link to="/product" className="footer-link">{t('gift_sets')}</Link>
+            </Space>
+          </Col>
+
+          <Col xs={24} md={12}>
+            <Title level={4} className="footer-title">{t('connect_us')}</Title>
+            <Paragraph className="footer-text">
+              {t('newsletter_desc')}
+            </Paragraph>
+            <div className="newsletter-form">
+              <Space.Compact style={{ width: '100%' }}>
+                <Input placeholder={t('email_placeholder')} className="newsletter-input" />
+                <Button type="primary" className="subscribe-btn">{t('subscribe')}</Button>
+              </Space.Compact>
+            </div>
+            <Checkbox className="consent-checkbox">
+              <span className="footer-text-sm">{t('consent')}</span>
+            </Checkbox>
+          </Col>
+        </Row>
+
+        <div className="footer-divider" />
+
+        <Row justify="space-between" align="middle" gutter={[24, 24]} className="footer-bottom">
+          <Col xs={24} md={12}>
+            <Space size="large" wrap>
+              <Space>
+                <EnvironmentOutlined className="footer-icon" />
+                <Text className="footer-text">{t('footer_address_val')}</Text>
+              </Space>
+              <Space>
+                <PhoneOutlined className="footer-icon" />
+                <Text className="footer-text">{t('footer_phone_val')}</Text>
+              </Space>
+            </Space>
+          </Col>
+
+          <Col xs={24} md={12} style={{ textAlign: 'right' }}>
+            <Space size="middle" className="social-icons">
+              <FacebookFilled className="social-icon" />
+              <InstagramFilled className="social-icon" />
+              <TwitterSquareFilled className="social-icon" />
+              <YoutubeFilled className="social-icon" />
+              <LinkedinFilled className="social-icon" />
+            </Space>
+          </Col>
+        </Row>
+
+        <div className="footer-copyright">
+          <Row justify="space-between">
+            <Col>
+              <Text className="footer-text-sm">{t('copyright_reserved')}</Text>
+            </Col>
+            <Col>
+              <Link to="/terms" className="footer-link-sm">{t('terms_and_policy')}</Link>
+            </Col>
+          </Row>
+        </div>
+      </div>
+
+    </AntFooter>
+  );
+}

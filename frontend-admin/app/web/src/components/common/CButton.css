@@ -1,0 +1,93 @@
+.c-button {
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: none !important;
+    border-radius: 50px;
+    position: relative;
+    overflow: hidden;
+    padding: 12px 32px;
+    min-width: 140px;
+    min-height: 48px;
+    outline: none;
+    border: none;
+}
+
+
+.c-button.admin-btn {
+    padding: 16px 36px;
+    font-size: 16px;
+    border-radius: 16px;
+}
+
+
+.c-button:active {
+    transform: scale(0.96);
+}
+
+.c-button-primary {
+    background: linear-gradient(135deg, var(--color_main_title), var(--color_secondary));
+    border: none;
+    color: white;
+    box-shadow: none !important;
+}
+
+.c-button-primary:hover {
+    background: linear-gradient(135deg, var(--color_secondary), var(--color_main_title));
+    transform: translateY(-3px);
+    box-shadow: none;
+}
+
+.c-button-outline {
+    background-color: transparent;
+    border: 2px solid var(--color_main_title);
+    color: var(--color_main_title);
+}
+
+.c-button-outline:hover {
+    background-color: #fdf2f6;
+    transform: translateY(-2px);
+    box-shadow: none;
+}
+
+.c-button-secondary {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+.c-button-secondary:hover {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+    color: #1e293b;
+    transform: translateY(-1px);
+}
+
+.c-button-danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border: none;
+    color: white;
+}
+
+.c-button-danger:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+    box-shadow: none;
+}
+
+.c-button:disabled {
+    background: #f1f5f9;
+    border-color: #e2e8f0;
+    color: #94a3b8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    opacity: 0.7;
+}
+
+

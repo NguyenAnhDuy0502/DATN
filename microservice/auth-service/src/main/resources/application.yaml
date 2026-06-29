@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: auth-service
+
+
+eureka:
+  client:
+    enabled: ${EUREKA_ENABLED:true}
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka}
+  instance:
+    prefer-ip-address: true
+
+server:
+  port: 8083
+
+springdoc:
+  api-docs:
+    path: /api/auth/v3/api-docs
+keycloak:
+  server-url: ${KEYCLOAK_BASE_URL:http://localhost:8181}
+  issuer: ${KEYCLOAK_ISSUER:http://localhost:8181/realms/bkeuty}
+  realm: ${REALM:bkeuty}
+  client-id: ${CLIENT_ID:bkeuty-auth-service}
+  client-secret: ${CLIENT_SECRET:xK07hX1FQOe3FeZVQGv9WSdoKCX24I0V}
+  jwks-uri: ${JWKS_URI:http://localhost:8181/realms/bkeuty/protocol/openid-connect/certs}

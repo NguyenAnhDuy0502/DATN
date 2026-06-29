@@ -1,0 +1,458 @@
+.review-dashboard-admin {
+    display: flex;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    padding: 32px 40px;
+    border-radius: 24px;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    position: relative;
+    overflow: hidden;
+}
+
+.rating-overview-admin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 150px;
+}
+
+.big-score-admin {
+    font-size: 4rem;
+    font-weight: 900;
+    color: #0f172a;
+    line-height: 1;
+    letter-spacing: -1.5px;
+}
+
+.star-stack-admin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.star-row-admin {
+    color: #f59e0b;
+    font-size: 1.1rem;
+    display: flex;
+    gap: 2px;
+}
+
+.total-reviews-admin {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rating-bars-admin {
+    flex: 1;
+    max-width: 450px;
+}
+
+.bar-row-admin {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 4px 10px;
+    border-radius: 10px;
+}
+
+.bar-row-admin:hover {
+    background: rgba(0,0,0,0.02);
+}
+
+.bar-row-admin.active {
+    color: var(--color_main_title);
+}
+
+.star-label-admin {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 50px;
+}
+
+.progress-bg-admin {
+    flex: 1;
+    height: 10px;
+    background: #f1f5f9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fi-admin {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+    border-radius: 20px;
+    transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.review-filters-admin {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding: 8px;
+    background: #f8fafc;
+    border-radius: 16px;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.review-filters-admin::-webkit-scrollbar {
+    height: 6px;
+}
+
+.review-filters-admin::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.review-filters-admin::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+.filter-chip-admin {
+    padding: 10px 22px;
+    border-radius: 12px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 700;
+    color: #64748b;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.filter-chip-admin:hover {
+    color: #0f172a;
+}
+
+.filter-chip-admin.active {
+    background: white;
+    color: var(--color_main_title);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+.admin-pr-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.admin-pr-card {
+    display: flex;
+    gap: 24px;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 24px;
+    transition: all 0.3s ease;
+}
+
+.admin-pr-card:hover {
+    border-color: #e2e8f0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+.admin-pr-user-avatar {
+    flex-shrink: 0;
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 18px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.admin-pr-main-content {
+    flex: 1;
+}
+
+.admin-pr-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.admin-pr-header-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-pr-user-name {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #0f172a;
+    word-break: break-all;
+}
+
+.admin-pr-badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-pr-badge {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.admin-pr-badge.user-id {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.admin-pr-badge.is-replied {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.admin-pr-badge.is-hidden {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.admin-pr-badge.not-replied {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.admin-pr-badge.variant-link {
+    background: #f1f5f9;
+    color: #0369a1;
+    cursor: pointer;
+    text-decoration: underline;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-pr-post-date {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.admin-pr-rating-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.verified-badge-admin {
+    font-size: 0.75rem;
+    color: #059669;
+    background: #ecfdf5;
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-weight: 700;
+    border: 1px solid #a7f3d0;
+}
+
+.admin-pr-comment-text {
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #334155;
+    font-size: 1rem;
+    white-space: pre-wrap;
+}
+
+.admin-pr-image-gallery {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.admin-pr-review-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 14px;
+    cursor: zoom-in;
+    border: 2px solid white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease;
+}
+
+.admin-pr-review-img:hover {
+    transform: scale(1.08);
+    z-index: 2;
+}
+
+
+.admin-reply-box-item {
+    background: #fdf2f8;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-left: 6px solid var(--color_main_title);
+    position: relative;
+}
+
+.admin-reply-header-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.admin-reply-header-item span:first-child {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--color_main_title);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.admin-reply-header-item span:last-child {
+    font-size: 0.8rem;
+    color: #9d174d;
+    font-weight: 500;
+}
+
+.admin-reply-content-item {
+    color: #831843;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.admin-reply-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(161, 5, 80, 0.1);
+    justify-content: flex-end;
+}
+
+.reply-action-btn {
+    border: none;
+    background: transparent;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.reply-action-btn.edit { color: #0284c7; }
+.reply-action-btn.edit:hover { background: #e0f2fe; }
+.reply-action-btn.delete { color: #e11d48; }
+.reply-action-btn.delete:hover { background: #ffe4e6; }
+
+.admin-pr-card-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    justify-content: flex-end;
+}
+
+.ant-rate-star-full .anticon,
+.ant-rate-star-half .ant-rate-star-first .anticon,
+.ant-rate-star-half .ant-rate-star-second .anticon {
+    color: #f59e0b !important;
+}
+
+.ant-rate-star:hover .anticon {
+    color: #fbbf24 !important;
+}
+
+@media (max-width: 768px) {
+    .review-dashboard-admin {
+        flex-direction: column;
+        padding: 32px 20px;
+        text-align: center;
+        gap: 32px;
+        border-radius: 20px;
+    }
+
+    .rating-bars-admin {
+        width: 100%;
+        max-width: none;
+        padding: 0 10px;
+    }
+
+    .review-filters-admin {
+        width: 100%;
+        overflow-x: auto;
+        padding: 8px;
+        gap: 8px;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .filter-chip-admin {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    .admin-pr-card {
+        padding: 24px 16px;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .admin-pr-user-avatar {
+        margin: 0 auto;
+    }
+
+    .admin-pr-card-header {
+        flex-direction: column;
+        gap: 4px;
+        align-items: center;
+    }
+
+    .admin-pr-rating-meta {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .admin-pr-image-gallery {
+        justify-content: center;
+    }
+
+    .admin-pr-review-img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .admin-pr-card-actions {
+        justify-content: center;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .admin-reply-box-item {
+        padding: 20px 16px;
+        margin-left: 0;
+        text-align: left;
+    }
+}

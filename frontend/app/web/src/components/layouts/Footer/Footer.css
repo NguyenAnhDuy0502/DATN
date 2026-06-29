@@ -1,0 +1,247 @@
+.app-footer {
+    background: linear-gradient(135deg, var(--color_main_title_dark) 0%, #1e1b4b 100%) !important;
+    color: #fff !important;
+    padding: 80px 0 30px !important;
+    font-family: inherit;
+    margin-top: auto;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
+
+.footer-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.footer-top-brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-brand-logo {
+    height: 60px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    opacity: 1;
+}
+
+.footer-title {
+    color: #fff !important;
+    font-weight: 800 !important;
+    font-size: 20px !important;
+    margin-bottom: 24px !important;
+    letter-spacing: 0.5px;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 15px;
+    display: block;
+    margin-bottom: 14px;
+    transition: all 0.3s;
+    font-weight: 500;
+}
+
+.footer-link:hover {
+    color: #fff !important;
+    padding-left: 8px;
+    opacity: 1;
+}
+
+.footer-text {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-text-sm {
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 14px;
+}
+
+.newsletter-form {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.newsletter-input {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: #fff !important;
+    border-radius: 50px 0 0 50px !important;
+    padding: 0 24px !important;
+    height: 52px !important;
+    box-shadow: none !important;
+    backdrop-filter: blur(10px);
+    font-size: 15px !important;
+}
+
+.newsletter-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.newsletter-input:focus {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.subscribe-btn {
+    background: linear-gradient(135deg, var(--color_secondary) 0%, var(--color_main_title) 100%) !important;
+    color: #fff !important;
+    border: none !important;
+    font-weight: 700 !important;
+    border-radius: 0 50px 50px 0 !important;
+    height: 52px !important;
+    padding: 0 32px !important;
+    transition: all 0.3s !important;
+    box-shadow: 0 4px 15px rgba(161, 5, 80, 0.4) !important;
+    font-size: 15px !important;
+}
+
+.subscribe-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(161, 5, 80, 0.6) !important;
+    filter: brightness(1.1);
+}
+
+.consent-checkbox .ant-checkbox-inner {
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+}
+
+.consent-checkbox:hover .ant-checkbox-inner {
+    border-color: #fff;
+}
+
+.consent-checkbox .ant-checkbox-checked .ant-checkbox-inner {
+    background-color: var(--color_secondary);
+    border-color: var(--color_secondary);
+}
+
+.footer-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: 50px 0 30px;
+}
+
+.footer-bottom {
+    padding-bottom: 20px;
+}
+
+.footer-icon {
+    color: var(--color_secondary) !important;
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+    justify-content: flex-end;
+}
+
+.social-icon {
+    font-size: 32px;
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.social-icon:hover {
+    color: var(--color_secondary);
+    transform: translateY(-5px) scale(1.1);
+}
+
+.footer-copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 30px;
+}
+
+.footer-link-sm {
+    color: rgba(255, 255, 255, 0.6) !important;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-link-sm:hover {
+    color: #fff !important;
+}
+
+.footer-certificates {
+    margin-bottom: 0px;
+}
+
+.gov-cert-img {
+    height: 55px;
+    opacity: 1;
+    transition: transform 0.3s ease;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.gov-cert-img:hover {
+    transform: scale(1.05);
+}
+
+.ant-float-btn-primary {
+    background: linear-gradient(135deg, var(--color_main_title) 0%, var(--color_secondary) 100%) !important;
+    border: none !important;
+}
+
+.ant-float-btn-primary:hover {
+    filter: brightness(1.1);
+}
+
+.ant-float-btn-group-circle .ant-float-btn {
+    margin-bottom: 20px !important;
+}
+
+.ant-float-btn-group-circle .ant-float-btn:last-child {
+    margin-bottom: 0 !important;
+}
+
+@media (max-width: 768px) {
+    .app-footer {
+        padding: 50px 0 20px !important;
+        border-top-left-radius: 24px;
+        border-top-right-radius: 24px;
+    }
+
+    .footer-container {
+        padding: 0 24px;
+    }
+
+    .footer-top-brand {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footer-brand-logo {
+        height: 50px;
+    }
+
+    .footer-title {
+        margin-top: 20px;
+        margin-bottom: 16px !important;
+    }
+
+    .social-icons {
+        justify-content: flex-start;
+        margin-top: 24px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom .ant-col {
+        text-align: left !important;
+        width: 100%;
+    }
+}
